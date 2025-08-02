@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --Blue-100: hsl(225, 100%, 94%);
+    --Blue-700: hsl(245, 75%, 52%);
+    --Blue-50: hsl(225, 100%, 98%);
+    --Gray-600: hsl(224, 23%, 55%);
+    --Blue-950: hsl(223, 47%, 23%);
+    --font-family:"Red Hat Display", sans-serif;
+
+}
+
+body{
+    background: var(--Blue-100);
+
+}
+main{
+    display: grid;
+    place-items: center;
+    height: 100vh;
+    font-family: var(--font-family);
+}
+.card-container{
+    width: clamp(321px, 30%, 1440px);
+    border-radius: 16px;  
+    background: white;  
+}
+.illustrator-container img{
+    border-radius: 16px 15px 0 0;
+}
+
+.title{
+    text-align: center;
+    color: var(--Blue-950);
+    margin: 1em 0 .8em 0;    
+    font-weight: 900;
+}
+
+.card-container p{
+    text-align: center;
+    color: var(--Gray-600);
+    margin: 1em;
+}
+
+.content-container{
+    padding-inline: clamp(1rem, 1rem + 0vw, 1rem);
+}
+
+.plan-container, .left-side{
+    display: flex;
+    align-items: center;
+}
+
+.plan-container{
+    border-radius: 10px;
+    background: var(--Blue-50);
+    margin: 0 auto; /* if set to 1 auto it will move the contaienr to the left */
+    padding: 1.25em 1em;
+    justify-content: space-between;
+
+}
+
+.left-side{
+    gap: 1em;
+}
+
+a{
+    color: var(--Blue-700);
+    font-weight: 800;
+}
+h4{
+    font-weight: 900;
+    color: var(--Blue-950);
+    margin-bottom: .3em;
+}
+
+.price{
+    color: var(--Gray-600);
+    font-weight: 700;
+
+}
+
+
+.btns-container{
+    margin: 2em 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2em;
+}
+
+.btns-container button:first-child{
+    background-color: var(--Blue-700);
+    color: white;
+    border: 0;
+    width: 100%;
+    padding: 1em 0;
+    border-radius: 8px;
+    font-weight: 700;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+    cursor: pointer;
+
+}
+
+.btns-container a:last-child{
+    color: var(--Gray-600);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+@media (max-width:321px) {
+    .illustrator-container img, .card-container{
+        border-radius: 0;
+    }
+    
+}
